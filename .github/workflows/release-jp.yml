@@ -28,6 +28,8 @@ jobs:
 
       - name: Create patch file
         run: |
+          set -euo pipefail
+
           VERSION="${{ steps.vars.outputs.version }}"
           JP_TAG="nagios-jp-${VERSION}"
           BASE_TAG="nagios-${VERSION}"
